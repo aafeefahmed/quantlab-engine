@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantlab-engine"
+version = "0.1.0"
+description = "Deterministic daily strategy simulation and research inputs"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7,<9"]
+
+[project.scripts]
+quantlab-legacy = "quantlab_engine.legacy:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+quantlab_engine = ["sample_prices.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
