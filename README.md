@@ -11,6 +11,9 @@ python3 -m venv .venv
 .venv/bin/python -m pytest
 ```
 
+GitHub Actions runs the engine suite on pull requests and pushes to main.
+The Engine tests check is required before merging into main.
+
 ## Public API
 
 ```python
